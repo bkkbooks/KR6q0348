@@ -1,0 +1,312 @@
+canonical_identifier: bkk:krp/KR6q0348/v1
+canonical_location: https://kanripo.org/bkk/KR6q0348/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 穆菴文康禪師語錄
+  identifiers:
+    alt_id:
+    - X71n1415
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X71/X71n1415.xml
+    old_id: X71n1415
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6q0348_000.yaml, hash: 'sha256:5aa1ba15e5abff59f51432c30054ba7619206aba11366ab813f0220a3d6afabe'}
+  - {seq: 1, filename: KR6q0348_001.yaml, hash: 'sha256:991350a436f27344e5e863ad6bb7428f7901fc3937747874e6529dce264bc478'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6q0348_001.markers.yaml, hash: 'sha256:8c2a873a0073c3a41c59e467f9265c397bb7bb174844e5a3df5083b000f57c63'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6q0348_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 6779
+  label: 穆菴和尚語錄
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0348_X_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 目次
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0348_X_001-mulu-2
+    span:
+    - body
+    - 37
+    - 37
+  label: 穆菴康和尚初住天台山明巖大梵禪寺語錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0348_X_001-mulu-3
+    span:
+    - body
+    - 1831
+    - 1831
+  label: 次住杭州龍華寶乘禪寺語錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0348_X_001-mulu-4
+    span:
+    - body
+    - 2886
+    - 2886
+  label: 次住鎮江金山龍游禪寺語錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0348_X_001-mulu-5
+    span:
+    - body
+    - 4297
+    - 4297
+  label: 秉拂
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0348_X_001-mulu-6
+    span:
+    - body
+    - 5433
+    - 5433
+  label: 偈贊
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0348_X_001-mulu-7
+    span:
+    - body
+    - 5435
+    - 5435
+  label: 觀音大士二首
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0348_X_001-mulu-8
+    span:
+    - body
+    - 5611
+    - 5611
+  label: 大士行道相
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0348_X_001-mulu-9
+    span:
+    - body
+    - 5644
+    - 5644
+  label: 大士童真相
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0348_X_001-mulu-10
+    span:
+    - body
+    - 5677
+    - 5677
+  label: 大士師子吼相
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0348_X_001-mulu-11
+    span:
+    - body
+    - 5717
+    - 5717
+  label: 大士四十二臂相
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0348_X_001-mulu-12
+    span:
+    - body
+    - 5831
+    - 5831
+  label: 文殊大士草衣相
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0348_X_001-mulu-13
+    span:
+    - body
+    - 5907
+    - 5907
+  label: 維摩居士
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0348_X_001-mulu-14
+    span:
+    - body
+    - 5985
+    - 5985
+  label: 鏡容大士
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0348_X_001-mulu-15
+    span:
+    - body
+    - 6093
+    - 6093
+  label: 穢跡金剛像
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0348_X_001-mulu-16
+    span:
+    - body
+    - 6178
+    - 6178
+  label: 栽松道者
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0348_X_001-mulu-17
+    span:
+    - body
+    - 6212
+    - 6212
+  label: 借韻示辯侍者
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0348_X_001-mulu-18
+    span:
+    - body
+    - 6274
+    - 6274
+  label: 寄允中巖宗師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0348_X_001-mulu-19
+    span:
+    - body
+    - 6308
+    - 6308
+  label: 牧童
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0348_X_001-mulu-20
+    span:
+    - body
+    - 6338
+    - 6338
+  label: 送詵維那
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0348_X_001-mulu-21
+    span:
+    - body
+    - 6370
+    - 6370
+  label: 次韻答滿藏主
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0348_X_001-mulu-22
+    span:
+    - body
+    - 6404
+    - 6404
+  label: 古德云青青翠竹盡是真如󳬂󳬂黃花無非般若頌云
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0348_X_001-mulu-23
+    span:
+    - body
+    - 6443
+    - 6443
+  label: 送僧
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0348_X_001-mulu-24
+    span:
+    - body
+    - 6473
+    - 6473
+  label: 持淨
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0348_X_001-mulu-25
+    span:
+    - body
+    - 6503
+    - 6503
+  label: 次韻寄夢堂和尚
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0348_X_001-mulu-26
+    span:
+    - body
+    - 6538
+    - 6538
+  label: 拜翠峰明覺祖師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0348_X_001-mulu-27
+    span:
+    - body
+    - 6573
+    - 6573
+  label: No. 1415-A 附記
+  type: mulu
+  level: 1
+hash: sha256:63c474392f1e45ce2f76e086549560d95becfc37644db6e582dd8de08adc3475
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

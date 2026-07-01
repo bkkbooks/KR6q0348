@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6q0348/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 穆菴文康禪師語錄
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X71/X71n1415.xml
+    old_id: X71n1415
+hash: sha256:5aa1ba15e5abff59f51432c30054ba7619206aba11366ab813f0220a3d6afabe
